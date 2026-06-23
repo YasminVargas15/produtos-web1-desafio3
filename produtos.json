@@ -1,0 +1,32 @@
+[
+    {
+        "nome": "Bola Handebol Kempa",
+        "preco": 459.99,
+        "categoria": "Esporte",
+        "estoque": 15
+    },
+    {
+        "nome": "Batom",
+        "preco": 59.98,
+        "categoria": "Maquiagem",
+        "estoque": 8
+    },
+    {
+        "nome": "Mochila",
+        "preco": 99.90,
+        "categoria": "Material Escolar",
+        "estoque": 5
+    },
+    {
+        "nome": "Kit Canetas",
+        "preco": 47.90,
+        "categoria": "Material Escolar",
+        "estoque": 12
+    },
+    {
+        "nome": "Moletom",
+        "preco": 436.99,
+        "categoria": "Roupa",
+        "estoque": 20
+    }
+]
